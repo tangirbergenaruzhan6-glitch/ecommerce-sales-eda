@@ -13,9 +13,7 @@ __pycache__/
 data/raw/*
 !data/raw/.gitkeep
 
-# Processed datasets
-data/processed/*
-!data/processed/.gitkeep
+# Processed analytical outputs
 
 # System files
 .DS_Store

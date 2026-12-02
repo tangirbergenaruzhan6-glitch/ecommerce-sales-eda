@@ -1,0 +1,4 @@
+event_type,total_events,missing_categories,missing_category_pct,missing_brands,missing_brand_pct
+view,40779399,13236458,32.46,6035988,14.8
+cart,926516,105726,11.41,18806,2.03
+purchase,742849,173425,23.35,58214,7.84
