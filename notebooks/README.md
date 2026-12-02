@@ -1,4 +1,4 @@
-\# Notebooks
+# Notebooks
 
 
 
@@ -8,11 +8,11 @@ e-commerce exploratory data analysis.
 
 
 
-\## Main Notebook
+## Main Notebook
 
 
 
-`01\\\_exploratory\\\_data\\\_analysis.ipynb`
+`01_exploratory_data_analysis.ipynb`
 
 
 
@@ -20,25 +20,25 @@ The notebook includes:
 
 
 
-\- Dataset inspection and schema analysis
+- Dataset inspection and schema analysis
 
-\- SQL-based event analysis using DuckDB
+- SQL-based event analysis using DuckDB
 
-\- Customer session conversion funnel
+- Customer session conversion funnel
 
-\- Product category and brand performance
+- Product category and brand performance
 
-\- Hourly and weekly activity analysis
+- Hourly and weekly activity analysis
 
-\- Data quality assessment
+- Data quality assessment
 
-\- Data visualization
+- Data visualization
 
-\- Export of aggregated analytical datasets
+- Export of aggregated analytical datasets
 
 
 
-\## Execution
+## Execution
 
 
 

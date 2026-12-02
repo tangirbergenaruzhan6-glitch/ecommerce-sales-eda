@@ -22,15 +22,15 @@ The dataset contains event-level information about customer interactions with pr
 
 |Column|Description|
 |-|-|
-|`event\\\_time`|Timestamp of the event|
-|`event\\\_type`|Interaction type: view, cart, or purchase|
-|`product\\\_id`|Product identifier|
-|`category\\\_id`|Category identifier|
-|`category\\\_code`|Product category|
+|`event_time`|Timestamp of the event|
+|`event_type`|Interaction type: view, cart, or purchase|
+|`product_id`|Product identifier|
+|`category_id`|Category identifier|
+|`category_code`|Product category|
 |`brand`|Product brand|
 |`price`|Product price|
-|`user\\\_id`|Customer identifier|
-|`user\\\_session`|Session identifier|
+|`user_id`|Customer identifier|
+|`user_session`|Session identifier|
 
 The raw CSV file is not included in this repository because of its large size. It must be downloaded separately from Kaggle.
 
@@ -54,16 +54,16 @@ ecommerce-sales-eda/
 │   └── raw/
 │       └── 2019-Oct.csv
 ├── notebooks/
-│   └── 01\\\_exploratory\\\_data\\\_analysis.ipynb
+│   └── 01_exploratory_data_analysis.ipynb
 ├── visualizations/
-│   ├── 01\\\_event\\\_distribution.png
-│   ├── 02\\\_conversion\\\_funnel.png
-│   ├── 03\\\_top\\\_categories.png
-│   ├── 04\\\_top\\\_brands.png
-│   ├── 05\\\_category\\\_ratio.png
-│   ├── 06\\\_hourly\\\_activity.png
-│   ├── 07\\\_weekly\\\_activity.png
-│   └── 08\\\_data\\\_quality\\\_by\\\_event\\\_type.png
+│   ├── 01_event_distribution.png
+│   ├── 02_conversion_funnel.png
+│   ├── 03_top_categories.png
+│   ├── 04_top_brands.png
+│   ├── 05_category_ratio.png
+│   ├── 06_hourly_activity.png
+│   ├── 07_weekly_activity.png
+│   └── 08_data_quality_by_event_type.png
 ├── .gitignore
 ├── README.md
 └── requirements.txt
@@ -71,7 +71,7 @@ ecommerce-sales-eda/
 
 ## Analysis and Results
 
-### 1\. Event Distribution
+### 1. Event Distribution
 
 The dataset contains three main customer interaction types.
 
@@ -83,9 +83,9 @@ The dataset contains three main customer interaction types.
 
 Product views represent the largest share of activity, while purchase events account for 1.75% of all recorded events.
 
-!\[Event Distribution](visualizations/01\_event\_distribution.png)
+![Event Distribution](visualizations/01_event_distribution.png)
 
-### 2\. Session Conversion Funnel
+### 2. Session Conversion Funnel
 
 A sequential session funnel was built using the timestamps of the first view, cart addition, and purchase within each session.
 
@@ -103,9 +103,9 @@ A sequential session funnel was built using the timestamps of the first view, ca
 
 The largest drop-off occurs between product viewing and cart addition.
 
-!\[Conversion Funnel](visualizations/02\_conversion\_funnel.png)
+![Conversion Funnel](visualizations/02_conversion_funnel.png)
 
-### 3\. Product Category Performance
+### 3. Product Category Performance
 
 * Smartphones are the most viewed identified product category.
 * Electronics clocks rank second.
@@ -113,9 +113,9 @@ The largest drop-off occurs between product viewing and cart addition.
 
 The analysis of the top 10 categories shows differences between viewing activity and purchase activity.
 
-!\[Top Product Categories](visualizations/03\_top\_categories.png)
+![Top Product Categories](visualizations/03_top_categories.png)
 
-### 4\. Brand Performance
+### 4. Brand Performance
 
 Samsung and Apple lead the analyzed brands by purchase event count.
 
@@ -126,9 +126,9 @@ Samsung and Apple lead the analyzed brands by purchase event count.
 
 Xiaomi ranks third among the analyzed brands.
 
-!\[Top Brands](visualizations/04\_top\_brands.png)
+![Top Brands](visualizations/04_top_brands.png)
 
-### 5\. Purchase-to-View Event Ratio
+### 5. Purchase-to-View Event Ratio
 
 The purchase-to-view event ratio was calculated to compare purchase activity with viewing activity across the analyzed categories.
 
@@ -137,9 +137,9 @@ The purchase-to-view event ratio was calculated to compare purchase activity wit
 
 This is an event-level comparison, not a customer-level conversion rate.
 
-!\[Purchase to View Ratio](visualizations/05\_category\_ratio.png)
+![Purchase to View Ratio](visualizations/05_category_ratio.png)
 
-### 6\. Hourly Activity
+### 6. Hourly Activity
 
 Customer activity varies throughout the day.
 
@@ -149,9 +149,9 @@ Customer activity varies throughout the day.
 
 The difference between viewing and purchasing peaks suggests that browsing activity and purchase activity follow different daily patterns.
 
-!\[Hourly Activity](visualizations/06\_hourly\_activity.png)
+![Hourly Activity](visualizations/06_hourly_activity.png)
 
-### 7\. Day-of-Week Activity
+### 7. Day-of-Week Activity
 
 Average daily purchase activity differs across weekdays.
 
@@ -163,9 +163,9 @@ Average daily purchase activity differs across weekdays.
 
 Friday has the highest average daily purchase activity, while Thursday has the lowest.
 
-!\[Weekly Activity](visualizations/07\_weekly\_activity.png)
+![Weekly Activity](visualizations/07_weekly_activity.png)
 
-### 8\. Data Quality Analysis
+### 8. Data Quality Analysis
 
 Missing category and brand values were examined across the dataset.
 
@@ -188,7 +188,7 @@ Category information is missing most frequently in view events. Purchase events 
 
 Brand information is more complete than category information across all event types.
 
-!\[Missing Data by Event Type](visualizations/08\_data\_quality\_by\_event\_type.png)
+![Missing Data by Event Type](visualizations/08_data_quality_by_event_type.png)
 
 ## Business Recommendations
 
@@ -214,14 +214,14 @@ These recommendations are analytical hypotheses and require further testing befo
 
 ## How to Run
 
-### 1\. Clone the repository
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/tangirbergenaruzhan6-glitch/ecommerce-sales-eda.git
 cd ecommerce-sales-eda
 ```
 
-### 2\. Create a virtual environment
+### 2. Create a virtual environment
 
 Windows:
 
@@ -237,13 +237,13 @@ python -m venv .venv
 source .venv/bin/activate
 ```
 
-### 3\. Install dependencies
+### 3. Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4\. Download the dataset
+### 4. Download the dataset
 
 Download `2019-Oct.csv` from Kaggle and place it in:
 
@@ -251,7 +251,7 @@ Download `2019-Oct.csv` from Kaggle and place it in:
 data/raw/2019-Oct.csv
 ```
 
-### 5\. Open the notebook
+### 5. Open the notebook
 
 From the project root, run:
 
@@ -260,7 +260,7 @@ cd notebooks
 jupyter notebook
 ```
 
-Open `01\\\_exploratory\\\_data\\\_analysis.ipynb` and run the cells from top to bottom.
+Open `01_exploratory_data_analysis.ipynb` and run the cells from top to bottom.
 
 ## Project Scope
 
