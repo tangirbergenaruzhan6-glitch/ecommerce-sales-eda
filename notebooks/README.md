@@ -12,7 +12,7 @@ e-commerce exploratory data analysis.
 
 
 
-`01\_exploratory\_data\_analysis.ipynb`
+`01\\\_exploratory\\\_data\\\_analysis.ipynb`
 
 
 

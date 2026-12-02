@@ -22,15 +22,15 @@ The dataset contains event-level information about customer interactions with pr
 
 |Column|Description|
 |-|-|
-|`event\_time`|Timestamp of the event|
-|`event\_type`|Interaction type: view, cart, or purchase|
-|`product\_id`|Product identifier|
-|`category\_id`|Category identifier|
-|`category\_code`|Product category|
+|`event\\\_time`|Timestamp of the event|
+|`event\\\_type`|Interaction type: view, cart, or purchase|
+|`product\\\_id`|Product identifier|
+|`category\\\_id`|Category identifier|
+|`category\\\_code`|Product category|
 |`brand`|Product brand|
 |`price`|Product price|
-|`user\_id`|Customer identifier|
-|`user\_session`|Session identifier|
+|`user\\\_id`|Customer identifier|
+|`user\\\_session`|Session identifier|
 
 The raw CSV file is not included in this repository because of its large size. It must be downloaded separately from Kaggle.
 
@@ -54,16 +54,16 @@ ecommerce-sales-eda/
 │   └── raw/
 │       └── 2019-Oct.csv
 ├── notebooks/
-│   └── 01\_exploratory\_data\_analysis.ipynb
+│   └── 01\\\_exploratory\\\_data\\\_analysis.ipynb
 ├── visualizations/
-│   ├── 01\_event\_distribution.png
-│   ├── 02\_conversion\_funnel.png
-│   ├── 03\_top\_categories.png
-│   ├── 04\_top\_brands.png
-│   ├── 05\_category\_ratio.png
-│   ├── 06\_hourly\_activity.png
-│   ├── 07\_weekly\_activity.png
-│   └── 08\_data\_quality\_by\_event\_type.png
+│   ├── 01\\\_event\\\_distribution.png
+│   ├── 02\\\_conversion\\\_funnel.png
+│   ├── 03\\\_top\\\_categories.png
+│   ├── 04\\\_top\\\_brands.png
+│   ├── 05\\\_category\\\_ratio.png
+│   ├── 06\\\_hourly\\\_activity.png
+│   ├── 07\\\_weekly\\\_activity.png
+│   └── 08\\\_data\\\_quality\\\_by\\\_event\\\_type.png
 ├── .gitignore
 ├── README.md
 └── requirements.txt
@@ -227,7 +227,7 @@ Windows:
 
 ```bash
 python -m venv .venv
-.venv\\Scripts\\activate
+.venv\\\\Scripts\\\\activate
 ```
 
 macOS and Linux:
@@ -260,7 +260,7 @@ cd notebooks
 jupyter notebook
 ```
 
-Open `01\_exploratory\_data\_analysis.ipynb` and run the cells from top to bottom.
+Open `01\\\_exploratory\\\_data\\\_analysis.ipynb` and run the cells from top to bottom.
 
 ## Project Scope
 
